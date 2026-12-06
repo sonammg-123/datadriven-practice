@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-11-15 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Easy | 2026-11-14 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-14 |
-| [The Longest Take](./practice/sql/the-longest-take) | SQL | Easy | 2026-11-01 |
+| [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-11-01 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-10-23 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-10-10 |
