@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Medium | 2026-10-10 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-10-09 |
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Easy | 2026-10-08 |
-| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Easy | 2026-10-06 |
+| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-10-06 |
 | [The Alphabet Sorter](./practice/python/the-alphabet-sorter) | Python | Medium | 2026-10-04 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-10-04 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
