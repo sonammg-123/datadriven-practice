@@ -2,7 +2,7 @@
 
 *Filing cabinet logic: everything goes in its proper drawer.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_alphabet_sorter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_alphabet_sorter)
 
 ## How it went
 
