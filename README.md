@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Easy | 2026-10-23 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Medium | 2026-10-10 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-10-09 |
-| [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Easy | 2026-10-08 |
+| [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-10-08 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-10-06 |
 | [The Alphabet Sorter](./practice/python/the-alphabet-sorter) | Python | Medium | 2026-10-04 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-10-04 |
