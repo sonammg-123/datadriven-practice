@@ -2,7 +2,7 @@
 
 *The key turns. Does it open?*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/caesar_shift_check)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/caesar_shift_check)
 
 ## How it went
 
