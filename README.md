@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 |---|---|---|---|
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Easy | 2026-11-24 |
 | [Status Report](./practice/sql/status-report) | SQL | Easy | 2026-11-23 |
-| [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Easy | 2026-11-22 |
+| [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-11-22 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-11-20 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-11-19 |
 | [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-11-18 |
