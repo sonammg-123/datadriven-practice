@@ -4,6 +4,14 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 <!-- datadriven:index:start -->
 
+## The Weekly
+
+1 data engineering challenge a week on hidden production data, graded blind at the freeze.
+
+| Week | Score | Rank | |
+|---|---:|---|---|
+| [Week 13: The Timecard](./weekly/week-13-the-timecard) | 0.2342 | #4 of 4 | [brief](https://datadriven.io/community/week-13) |
+
 ## Practice
 
 | Problem | Domain | Difficulty | Solved |
