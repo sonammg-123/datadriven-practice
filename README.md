@@ -16,6 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-13 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-12-12 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Medium | 2026-11-24 |
