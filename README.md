@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-14 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-11-01 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
-| [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-10-23 |
+| [Letters from Rome](./practice/python/letters-from-rome) | Python | Hard | 2026-10-23 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-10 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-09 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-10-08 |
