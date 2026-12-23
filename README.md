@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-17 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-17 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-17 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-17 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-17 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-16 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-11-16 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-11-16 |
