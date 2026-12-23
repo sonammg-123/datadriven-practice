@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-11-16 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-16 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-11-15 |
-| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-11-14 |
+| [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-11-14 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-14 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-11-01 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
