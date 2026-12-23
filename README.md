@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-12-12 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-11-24 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-11-23 |
-| [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-11-22 |
+| [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-11-22 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-11-20 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-11-19 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-11-18 |
