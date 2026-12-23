@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-17 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-13 |
-| [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-12-12 |
+| [Front of the Store](./practice/sql/front-of-the-store) | SQL | Easy | 2026-12-12 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-11-24 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-11-23 |
 | [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-11-22 |
