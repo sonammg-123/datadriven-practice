@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-13 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-12-12 |
-| [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Medium | 2026-11-24 |
+| [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-11-24 |
 | [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-11-23 |
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-11-22 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-11-20 |
