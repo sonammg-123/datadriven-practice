@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-10-23 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-10 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-09 |
-| [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-10-08 |
+| [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-10-08 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-10-06 |
 | [The Alphabet Sorter](./practice/python/the-alphabet-sorter) | Python | Medium | 2026-10-04 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-04 |
