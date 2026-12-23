@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Three-Value Sum Combinations](./practice/sql/three-value-sum-combinations) | SQL | Hard | 2026-12-23 |
+| [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-12-23 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-17 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-13 |
