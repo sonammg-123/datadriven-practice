@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-17 |
-| [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
+| [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-13 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-12-12 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-11-24 |
