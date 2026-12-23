@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-17 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-17 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-17 |
-| [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-16 |
+| [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-11-16 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-11-16 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-11-16 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-16 |
