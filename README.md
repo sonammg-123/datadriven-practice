@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-11-14 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-14 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-11-01 |
-| [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
+| [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-10-23 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-10 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-09 |
