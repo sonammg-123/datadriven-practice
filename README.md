@@ -17,6 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-24 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-24 |
 | [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-12-23 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-17 |
