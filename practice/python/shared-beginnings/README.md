@@ -1,8 +1,8 @@
-# The Alphabet Sorter
+# Shared Beginnings
 
-*Filing cabinet logic: everything goes in its proper drawer.*
+*We stopped reading after one letter*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_alphabet_sorter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/shared_beginnings)
 
 ## How it went
 

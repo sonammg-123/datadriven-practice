@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-09 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-10-08 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-10-06 |
-| [The Alphabet Sorter](./practice/python/the-alphabet-sorter) | Python | Medium | 2026-10-04 |
+| [Shared Beginnings](./practice/python/shared-beginnings) | Python | Medium | 2026-10-04 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-04 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
 
