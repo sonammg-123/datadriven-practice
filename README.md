@@ -17,6 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-25 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-24 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-12-24 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-24 |
