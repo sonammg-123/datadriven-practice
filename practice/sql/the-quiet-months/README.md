@@ -1,6 +1,6 @@
 # The Quiet Months
 
-*What did each customer's spending do since the month before?*
+*You spent nothing and finance noticed*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_quiet_months)
 
