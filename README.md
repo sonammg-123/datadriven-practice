@@ -17,6 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-26 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-12-26 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-25 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-24 |
