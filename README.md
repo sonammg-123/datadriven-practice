@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-12-28 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-28 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-26 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-12-26 |
