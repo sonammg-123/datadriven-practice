@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-12-30 |
 | [Still in the Room](./practice/sql/still-in-the-room) | SQL | Hard | 2026-12-30 |
 | [A Crowd of One](./practice/sql/a-crowd-of-one) | SQL | Medium | 2026-12-30 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-12-28 |
