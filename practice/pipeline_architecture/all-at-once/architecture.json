@@ -1,0 +1,100 @@
+{
+  "components": [
+    {
+      "id": "s_1798720649368_2",
+      "name": "Mongo DB",
+      "type": "source",
+      "position": {
+        "x": 94,
+        "y": 96
+      }
+    },
+    {
+      "id": "s_1798720657477_3",
+      "name": "Get only changed documents",
+      "type": "transform",
+      "position": {
+        "x": 98,
+        "y": 96
+      }
+    },
+    {
+      "id": "s_1798720660758_4",
+      "name": "Flatten documents",
+      "type": "transform",
+      "position": {
+        "x": 103,
+        "y": 96
+      }
+    },
+    {
+      "id": "s_1798720707890_5",
+      "name": "Qualtiy_check",
+      "type": "quality_gate",
+      "position": {
+        "x": 108,
+        "y": 96
+      }
+    },
+    {
+      "id": "s_1798720735792_6",
+      "name": "RedShift",
+      "type": "source",
+      "position": {
+        "x": 121,
+        "y": 96
+      }
+    },
+    {
+      "id": "s_1798720766597_7",
+      "name": "Staging",
+      "type": "source",
+      "position": {
+        "x": 112,
+        "y": 96
+      }
+    },
+    {
+      "id": "s_1798720777932_8",
+      "name": "Transactional Merge",
+      "type": "transform",
+      "position": {
+        "x": 116,
+        "y": 96
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "s_1798720649368_2",
+      "to": "s_1798720657477_3",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798720657477_3",
+      "to": "s_1798720660758_4",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798720660758_4",
+      "to": "s_1798720707890_5",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798720707890_5",
+      "to": "s_1798720766597_7",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798720766597_7",
+      "to": "s_1798720777932_8",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798720777932_8",
+      "to": "s_1798720735792_6",
+      "type": "data_flow"
+    }
+  ],
+  "zones": []
+}
