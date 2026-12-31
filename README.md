@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Opening Credits](./practice/python/opening-credits) | Python | Easy | 2026-12-31 |
 | [Loved or Sold](./practice/sql/loved-or-sold) | SQL | Easy | 2026-12-31 |
 | [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-12-31 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-31 |
