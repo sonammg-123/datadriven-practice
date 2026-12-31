@@ -4,6 +4,9 @@
       "id": "s_1798720649368_2",
       "name": "Mongo DB",
       "type": "source",
+      "zones": [
+        "Zone"
+      ],
       "position": {
         "x": 94,
         "y": 96
@@ -13,6 +16,9 @@
       "id": "s_1798720657477_3",
       "name": "Get only changed documents",
       "type": "transform",
+      "zones": [
+        "Zone"
+      ],
       "position": {
         "x": 98,
         "y": 96
@@ -22,6 +28,9 @@
       "id": "s_1798720660758_4",
       "name": "Flatten documents",
       "type": "transform",
+      "zones": [
+        "Zone 2"
+      ],
       "position": {
         "x": 103,
         "y": 96
@@ -31,6 +40,9 @@
       "id": "s_1798720707890_5",
       "name": "Qualtiy_check",
       "type": "quality_gate",
+      "zones": [
+        "Zone 2"
+      ],
       "position": {
         "x": 108,
         "y": 96
@@ -40,6 +52,9 @@
       "id": "s_1798720735792_6",
       "name": "RedShift",
       "type": "source",
+      "zones": [
+        "Zone 3"
+      ],
       "position": {
         "x": 121,
         "y": 96
@@ -49,6 +64,9 @@
       "id": "s_1798720766597_7",
       "name": "Staging",
       "type": "source",
+      "zones": [
+        "Zone 3"
+      ],
       "position": {
         "x": 112,
         "y": 96
@@ -58,6 +76,9 @@
       "id": "s_1798720777932_8",
       "name": "Transactional Merge",
       "type": "transform",
+      "zones": [
+        "Zone 3"
+      ],
       "position": {
         "x": 116,
         "y": 96
@@ -96,5 +117,52 @@
       "type": "data_flow"
     }
   ],
-  "zones": []
+  "zones": [
+    {
+      "id": "s_1798720827753_15",
+      "name": "Zone",
+      "color": "Bronze",
+      "position": {
+        "x": 93,
+        "y": 92,
+        "width": 10,
+        "height": 12
+      },
+      "components": [
+        "s_1798720649368_2",
+        "s_1798720657477_3"
+      ]
+    },
+    {
+      "id": "s_1798720837667_16",
+      "name": "Zone 2",
+      "color": "Silver",
+      "position": {
+        "x": 103,
+        "y": 92,
+        "width": 10,
+        "height": 12
+      },
+      "components": [
+        "s_1798720660758_4",
+        "s_1798720707890_5"
+      ]
+    },
+    {
+      "id": "s_1798720842765_17",
+      "name": "Zone 3",
+      "color": "Gold",
+      "position": {
+        "x": 113,
+        "y": 92,
+        "width": 10,
+        "height": 12
+      },
+      "components": [
+        "s_1798720735792_6",
+        "s_1798720766597_7",
+        "s_1798720777932_8"
+      ]
+    }
+  ]
 }

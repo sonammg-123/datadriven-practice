@@ -17,13 +17,19 @@
 
 ```mermaid
 flowchart LR
-    n1[("<b>Source</b><br/>Mongo DB")]
-    n2["<b>Transform</b><br/>Get only changed documents"]
-    n3["<b>Transform</b><br/>Flatten documents"]
-    n4{{"<b>Quality</b><br/>Qualtiy_check"}}
-    n5[("<b>Source</b><br/>RedShift")]
-    n6[("<b>Source</b><br/>Staging")]
-    n7["<b>Transform</b><br/>Transactional Merge"]
+    subgraph z1["Zone"]
+        n1[("<b>Source</b><br/>Mongo DB")]
+        n2["<b>Transform</b><br/>Get only changed documents"]
+    end
+    subgraph z2["Zone 2"]
+        n3["<b>Transform</b><br/>Flatten documents"]
+        n4{{"<b>Quality</b><br/>Qualtiy_check"}}
+    end
+    subgraph z3["Zone 3"]
+        n5[("<b>Source</b><br/>RedShift")]
+        n6[("<b>Source</b><br/>Staging")]
+        n7["<b>Transform</b><br/>Transactional Merge"]
+    end
     n1 --> n2
     n2 --> n3
     n3 --> n4
@@ -36,6 +42,9 @@ flowchart LR
     class n1,n5,n6 source
     class n2,n3,n7 transform
     class n4 quality_gate
+    style z1 fill:#CD7F3233,stroke:#A85A17,color:#A85A17,stroke-dasharray:6 4
+    style z2 fill:#FFFFFF47,stroke:#5C6572,color:#5C6572,stroke-dasharray:6 4
+    style z3 fill:#FFD70038,stroke:#9C7A00,color:#9C7A00,stroke-dasharray:6 4
     linkStyle 0 stroke:#3B82F6
     linkStyle 1 stroke:#3B82F6
     linkStyle 2 stroke:#3B82F6
