@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-31 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-12-31 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-12-30 |
 | [Still in the Room](./practice/sql/still-in-the-room) | SQL | Hard | 2026-12-30 |
