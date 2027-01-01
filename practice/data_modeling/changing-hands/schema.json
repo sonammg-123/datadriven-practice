@@ -1,0 +1,173 @@
+{
+  "tables": [
+    {
+      "name": "consumers",
+      "columns": [
+        {
+          "name": "consumers_id",
+          "key": "pk"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "city"
+        },
+        {
+          "name": "created_at"
+        }
+      ]
+    },
+    {
+      "name": "merchants",
+      "columns": [
+        {
+          "name": "merchant_id",
+          "key": "pk"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "city"
+        },
+        {
+          "name": "category"
+        }
+      ]
+    },
+    {
+      "name": "couriers",
+      "columns": [
+        {
+          "name": "courier_id",
+          "key": "pk"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "vehichle_type"
+        },
+        {
+          "name": "joined_at"
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "columns": [
+        {
+          "name": "order_id",
+          "key": "pk"
+        },
+        {
+          "name": "consumer_id",
+          "key": "fk"
+        },
+        {
+          "name": "merchnat_id",
+          "key": "fk"
+        },
+        {
+          "name": "placed_at"
+        },
+        {
+          "name": "order_status"
+        },
+        {
+          "name": "order_revenue"
+        }
+      ]
+    },
+    {
+      "name": "delivery_attempts",
+      "columns": [
+        {
+          "name": "attempt_id",
+          "key": "pk"
+        },
+        {
+          "name": "courier_id",
+          "key": "fk"
+        },
+        {
+          "name": "order_id",
+          "key": "uk"
+        },
+        {
+          "name": "attempt_number",
+          "key": "uk"
+        },
+        {
+          "name": "accepted_at"
+        },
+        {
+          "name": "picked_up_at"
+        },
+        {
+          "name": "cancelled_at"
+        },
+        {
+          "name": "dropped_off_at"
+        },
+        {
+          "name": "attempt_status"
+        },
+        {
+          "name": "cancellation_reason"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "orders",
+        "column": "consumer_id",
+        "cardinality": "zeroOrOne"
+      },
+      "to": {
+        "table": "consumers",
+        "column": "consumers_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "orders",
+        "column": "merchnat_id",
+        "cardinality": "zeroOrOne"
+      },
+      "to": {
+        "table": "merchants",
+        "column": "merchant_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "orders",
+        "column": "order_id"
+      },
+      "to": {
+        "table": "delivery_attempts",
+        "column": "order_id",
+        "cardinality": "zeroOrOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "delivery_attempts",
+        "column": "courier_id",
+        "cardinality": "zeroOrOne"
+      },
+      "to": {
+        "table": "couriers",
+        "column": "courier_id"
+      },
+      "foreign_key": true
+    }
+  ]
+}
