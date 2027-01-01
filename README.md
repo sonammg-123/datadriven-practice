@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Between the Cameras](./practice/data_modeling/between-the-cameras) | Data Modeling | Easy | 2027-01-01 |
 | [Changing Hands](./practice/data_modeling/changing-hands) | Data Modeling | Easy | 2027-01-01 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2027-01-01 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |

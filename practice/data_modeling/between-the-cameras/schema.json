@@ -1,0 +1,188 @@
+{
+  "tables": [
+    {
+      "name": "toll_sections",
+      "columns": [
+        {
+          "name": "section_id",
+          "key": "pk"
+        },
+        {
+          "name": "section_name"
+        },
+        {
+          "name": "length"
+        }
+      ]
+    },
+    {
+      "name": "cameras",
+      "columns": [
+        {
+          "name": "camera_id",
+          "key": "pk"
+        },
+        {
+          "name": "section_id",
+          "key": "fk"
+        },
+        {
+          "name": "camera_role"
+        }
+      ]
+    },
+    {
+      "name": "vehicles",
+      "columns": [
+        {
+          "name": "vehicle_id",
+          "key": "pk"
+        },
+        {
+          "name": "plate_number",
+          "key": "uk"
+        }
+      ]
+    },
+    {
+      "name": "plate_reads",
+      "columns": [
+        {
+          "name": "read_id",
+          "key": "pk"
+        },
+        {
+          "name": "camera_id",
+          "key": "fk"
+        },
+        {
+          "name": "vehicle_id",
+          "key": "fk"
+        },
+        {
+          "name": "read_at"
+        }
+      ]
+    },
+    {
+      "name": "crossings",
+      "columns": [
+        {
+          "name": "crossing_id",
+          "key": "pk"
+        },
+        {
+          "name": "vehicle_id",
+          "key": "fk"
+        },
+        {
+          "name": "section_id",
+          "key": "fk"
+        },
+        {
+          "name": "entry_read_id",
+          "key": "uk"
+        },
+        {
+          "name": "exit_read_id",
+          "key": "uk"
+        },
+        {
+          "name": "entry_at"
+        },
+        {
+          "name": "exit_at"
+        },
+        {
+          "name": "crossing_status"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "cameras",
+        "column": "camera_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "toll_sections",
+        "column": "section_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "crossings",
+        "column": "section_id",
+        "cardinality": "zeroOrOne"
+      },
+      "to": {
+        "table": "toll_sections",
+        "column": "section_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "plate_reads",
+        "column": "camera_id",
+        "cardinality": "zeroOrOne"
+      },
+      "to": {
+        "table": "cameras",
+        "column": "camera_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "plate_reads",
+        "column": "vehicle_id"
+      },
+      "to": {
+        "table": "vehicles",
+        "column": "vehicle_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "crossings",
+        "column": "vehicle_id",
+        "cardinality": "zeroOrOne"
+      },
+      "to": {
+        "table": "vehicles",
+        "column": "vehicle_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "plate_reads",
+        "column": "read_id",
+        "cardinality": "zeroOrOne"
+      },
+      "to": {
+        "table": "crossings",
+        "column": "entry_read_id",
+        "cardinality": "zeroOrOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "plate_reads",
+        "column": "read_id"
+      },
+      "to": {
+        "table": "crossings",
+        "column": "exit_read_id",
+        "cardinality": "zeroOrOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
