@@ -1,0 +1,170 @@
+{
+  "components": [
+    {
+      "id": "s_1798813777994_0",
+      "name": "Rating changes",
+      "type": "source",
+      "position": {
+        "x": 93,
+        "y": 94
+      }
+    },
+    {
+      "id": "s_1798813780977_1",
+      "name": "Rating Stream",
+      "type": "queue",
+      "position": {
+        "x": 98,
+        "y": 94
+      }
+    },
+    {
+      "id": "s_1798813782769_2",
+      "name": "live rating publishes",
+      "type": "transform",
+      "position": {
+        "x": 104,
+        "y": 94
+      }
+    },
+    {
+      "id": "s_1798813822181_3",
+      "name": "History Building rating",
+      "type": "transform",
+      "position": {
+        "x": 93,
+        "y": 98
+      }
+    },
+    {
+      "id": "s_1798813826587_4",
+      "name": "Rating History",
+      "type": "storage",
+      "position": {
+        "x": 98,
+        "y": 98
+      }
+    },
+    {
+      "id": "s_1798813832613_5",
+      "name": "Analysts",
+      "type": "consumer",
+      "position": {
+        "x": 102,
+        "y": 98
+      }
+    },
+    {
+      "id": "s_1798815606411_6",
+      "name": "prices and splits",
+      "type": "source",
+      "position": {
+        "x": 93,
+        "y": 102
+      }
+    },
+    {
+      "id": "s_1798815612801_7",
+      "name": "validate prices",
+      "type": "quality_gate",
+      "position": {
+        "x": 97,
+        "y": 102
+      }
+    },
+    {
+      "id": "s_1798815638918_8",
+      "name": "RawPrices and splitFactors",
+      "type": "storage",
+      "position": {
+        "x": 101,
+        "y": 102
+      }
+    },
+    {
+      "id": "s_1798815642824_9",
+      "name": "Adjust split stack only",
+      "type": "transform",
+      "position": {
+        "x": 105,
+        "y": 102
+      }
+    },
+    {
+      "id": "s_1798815646930_10",
+      "name": "adjusted prices",
+      "type": "storage",
+      "position": {
+        "x": 110,
+        "y": 102
+      }
+    },
+    {
+      "id": "s_1798815741394_13",
+      "name": "Bank Clients",
+      "type": "consumer",
+      "position": {
+        "x": 109,
+        "y": 94
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "s_1798813777994_0",
+      "to": "s_1798813780977_1",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798813780977_1",
+      "to": "s_1798813782769_2",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798813782769_2",
+      "to": "s_1798815741394_13",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798813780977_1",
+      "to": "s_1798813822181_3",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798813822181_3",
+      "to": "s_1798813826587_4",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798813826587_4",
+      "to": "s_1798813832613_5",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798815606411_6",
+      "to": "s_1798815612801_7",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798815612801_7",
+      "to": "s_1798815638918_8",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798815638918_8",
+      "to": "s_1798815642824_9",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798815642824_9",
+      "to": "s_1798815646930_10",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798815646930_10",
+      "to": "s_1798813832613_5",
+      "type": "data_flow"
+    }
+  ],
+  "zones": []
+}

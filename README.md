@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Price of History](./practice/pipeline_architecture/the-price-of-history) | Pipeline Architecture | Medium | 2027-01-01 |
 | [The Fleet That Never Stops](./practice/pipeline_architecture/the-fleet-that-never-stops) | Pipeline Architecture | Hard | 2027-01-01 |
 | [Between the Cameras](./practice/data_modeling/between-the-cameras) | Data Modeling | Easy | 2027-01-01 |
 | [Changing Hands](./practice/data_modeling/changing-hands) | Data Modeling | Easy | 2027-01-01 |
