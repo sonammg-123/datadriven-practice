@@ -1,0 +1,161 @@
+{
+  "components": [
+    {
+      "id": "s_1798812623640_70",
+      "name": "Truck GPS device",
+      "type": "source",
+      "position": {
+        "x": 93,
+        "y": 94
+      }
+    },
+    {
+      "id": "s_1798812627913_71",
+      "name": "ping stream",
+      "type": "queue",
+      "position": {
+        "x": 97,
+        "y": 94
+      }
+    },
+    {
+      "id": "s_1798812631975_72",
+      "name": "Live stream processor",
+      "type": "transform",
+      "position": {
+        "x": 102,
+        "y": 94
+      }
+    },
+    {
+      "id": "s_1798812638159_73",
+      "name": "latest_position-store",
+      "type": "storage",
+      "position": {
+        "x": 107,
+        "y": 94
+      }
+    },
+    {
+      "id": "s_1798812698608_74",
+      "name": "Dispatches live map",
+      "type": "consumer",
+      "position": {
+        "x": 92,
+        "y": 98
+      }
+    },
+    {
+      "id": "s_1798812701289_75",
+      "name": "validate and deduplicate",
+      "type": "quality_gate",
+      "position": {
+        "x": 97,
+        "y": 98
+      }
+    },
+    {
+      "id": "s_1798812713557_76",
+      "name": "Raw archive",
+      "type": "storage",
+      "position": {
+        "x": 101,
+        "y": 98
+      }
+    },
+    {
+      "id": "s_1798812717319_77",
+      "name": "hourly masking",
+      "type": "transform",
+      "position": {
+        "x": 105,
+        "y": 98
+      }
+    },
+    {
+      "id": "s_1798812735230_78",
+      "name": "analytics archive",
+      "type": "storage",
+      "position": {
+        "x": 109,
+        "y": 98
+      }
+    },
+    {
+      "id": "s_1798812744149_79",
+      "name": "data science",
+      "type": "consumer",
+      "position": {
+        "x": 113,
+        "y": 98
+      }
+    },
+    {
+      "id": "s_1798812858136_80",
+      "name": "dead letter storage",
+      "type": "storage",
+      "position": {
+        "x": 97,
+        "y": 102
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "s_1798812623640_70",
+      "to": "s_1798812627913_71",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812627913_71",
+      "to": "s_1798812631975_72",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812631975_72",
+      "to": "s_1798812638159_73",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812638159_73",
+      "to": "s_1798812698608_74",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812698608_74",
+      "to": "s_1798812701289_75",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812701289_75",
+      "to": "s_1798812858136_80",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812858136_80",
+      "to": "s_1798812713557_76",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812713557_76",
+      "to": "s_1798812717319_77",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812717319_77",
+      "to": "s_1798812735230_78",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812735230_78",
+      "to": "s_1798812744149_79",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798812627913_71",
+      "to": "s_1798812701289_75",
+      "type": "data_flow"
+    }
+  ],
+  "zones": []
+}
