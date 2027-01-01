@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2027-01-01 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [All at Once](./practice/pipeline_architecture/all-at-once) | Pipeline Architecture | Easy | 2026-12-31 |
 | [Opening Credits](./practice/python/opening-credits) | Python | Easy | 2026-12-31 |
