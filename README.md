@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2027-01-02 |
 | [Below the Boardroom](./practice/sql/below-the-boardroom) | SQL | Easy | 2027-01-02 |
 | [The Price of History](./practice/pipeline_architecture/the-price-of-history) | Pipeline Architecture | Medium | 2027-01-01 |
 | [The Fleet That Never Stops](./practice/pipeline_architecture/the-fleet-that-never-stops) | Pipeline Architecture | Hard | 2027-01-01 |
