@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cool_forge_4366), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Parked for Now](./practice/data_modeling/parked-for-now) | Data Modeling | Medium | 2027-01-02 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2027-01-02 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2027-01-02 |
 | [Below the Boardroom](./practice/sql/below-the-boardroom) | SQL | Easy | 2027-01-02 |

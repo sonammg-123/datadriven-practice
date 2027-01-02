@@ -1,0 +1,154 @@
+{
+  "tables": [
+    {
+      "name": "truck",
+      "columns": [
+        {
+          "name": "truck_id",
+          "key": "pk"
+        },
+        {
+          "name": "truck_name"
+        }
+      ]
+    },
+    {
+      "name": "location",
+      "columns": [
+        {
+          "name": "location_id",
+          "key": "pk"
+        },
+        {
+          "name": "location_name"
+        },
+        {
+          "name": "location_address"
+        }
+      ]
+    },
+    {
+      "name": "menu_item",
+      "columns": [
+        {
+          "name": "menu_item_id",
+          "key": "pk"
+        },
+        {
+          "name": "truck_id",
+          "key": "fk"
+        },
+        {
+          "name": "dish_name"
+        },
+        {
+          "name": "current_price"
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "columns": [
+        {
+          "name": "order_id",
+          "key": "pk"
+        },
+        {
+          "name": "truck_id",
+          "key": "fk"
+        },
+        {
+          "name": "location_id",
+          "key": "fk"
+        },
+        {
+          "name": "ordered_at"
+        }
+      ]
+    },
+    {
+      "name": "order_line",
+      "columns": [
+        {
+          "name": "order_id",
+          "key": "fk"
+        },
+        {
+          "name": "line_no"
+        },
+        {
+          "name": "menu_item_id",
+          "key": "fk"
+        },
+        {
+          "name": "quantity"
+        },
+        {
+          "name": "unit_price"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "menu_item",
+        "column": "menu_item_id",
+        "cardinality": "many"
+      },
+      "to": {
+        "table": "truck",
+        "column": "truck_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "orders",
+        "column": "truck_id",
+        "cardinality": "many"
+      },
+      "to": {
+        "table": "truck",
+        "column": "truck_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "orders",
+        "column": "location_id",
+        "cardinality": "many"
+      },
+      "to": {
+        "table": "location",
+        "column": "location_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "order_line",
+        "column": "order_id",
+        "cardinality": "many"
+      },
+      "to": {
+        "table": "orders",
+        "column": "order_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "order_line",
+        "column": "menu_item_id",
+        "cardinality": "many"
+      },
+      "to": {
+        "table": "menu_item",
+        "column": "menu_item_id"
+      },
+      "foreign_key": true
+    }
+  ]
+}
